@@ -1,4 +1,6 @@
 Running a business is an exciting journey, but it's not without its challenges. Whether you are a startup founder or a seasoned entrepreneur, navigating through common business obstacles is inevitable. However, with the right strategies and mindset, these challenges can become stepping stones to success.
+![How to Tackle Common Business Challenges](https://github.com/user-attachments/assets/cac1105a-86d1-46dd-82df-033f748e9bc5)
+
 
 I, [Amit Chauhan](https://www.amitchauhan.com/), have encountered and overcome various business challenges throughout my entrepreneurial journey. From building companies from scratch to scaling them, my experience has taught me that the way you tackle problems can define your success. In this article, I’ll share some essential strategies to effectively manage common business challenges and ensure sustained growth.
 
